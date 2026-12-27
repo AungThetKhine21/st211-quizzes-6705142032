@@ -22,6 +22,12 @@ My lab work for the course at Siam University, written in Python with `pytest`. 
 | 06 | [Mocking and Test Doubles](Lab06-Mocking-Test-Doubles/) | `Mock`, `patch`, `patch.object`, call verification, `side_effect` | [README](Lab06-Mocking-Test-Doubles/README.md) |
 | 07 | [Code Coverage](Lab07-Code-Coverage/) | line and branch coverage, finding missed lines, `.coveragerc`, minimum threshold | [README](Lab07-Code-Coverage/README.md) |
 
+## Assignment
+
+| Folder | Topics | Guide |
+|---|---|---|
+| [RomanConversion](RomanConversion/) | two-way conversion, input validation, parameterized and round-trip tests | [README](RomanConversion/README.md) |
+
 ## What Is Inside Each Lab
 
 ### Lab 01: Testing Fundamentals

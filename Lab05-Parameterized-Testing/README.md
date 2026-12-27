@@ -1,8 +1,14 @@
 # Lab 5: Parameterized Testing
 
 **Course:** 192-211 Automated Software Testing
+**Student:** Aung Thet Khine  
 **Student ID:** 6705142032
 **University:** Siam University
+
+This lab covers `parametrize`, cross-product, custom IDs, parametrized fixtures, JSON/CSV data.
+
+## Key Takeaway
+One test function can cover many cases, each reported separately.
 
 ## Overview
 - [`basic-parameterization/`](basic-parameterization/): One test, many inputs

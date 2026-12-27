@@ -1,8 +1,14 @@
 # Lab 7: Code Coverage
 
 **Course:** 192-211 Automated Software Testing
+**Student:** Aung Thet Khine  
 **Student ID:** 6705142032
 **University:** Siam University
+
+This lab covers line and branch coverage, finding missed lines, `.coveragerc`, minimum threshold.
+
+## Key Takeaway
+Coverage shows what ran, not whether the result was checked.
 
 ## Overview
 - [`run-coverage/`](run-coverage/): Partial tests, leaving gaps to find

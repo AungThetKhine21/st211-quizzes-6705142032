@@ -1,8 +1,14 @@
 # Lab 2: Effective Test Cases
 
 **Course:** 192-211 Automated Software Testing
+**Student:** Aung Thet Khine  
 **Student ID:** 6705142032
 **University:** Siam University
+
+This lab covers AAA pattern, test independence, boundary values, descriptive names, positive and negative cases.
+
+## Key Takeaway
+Bugs tend to hide at the edges of a range, and each test should stand alone.
 
 ## Overview
 - [`aaa-pattern/`](aaa-pattern/): Arrange, Act, Assert, and what to avoid

@@ -1,8 +1,14 @@
 # Lab 6: Mocking and Test Doubles
 
 **Course:** 192-211 Automated Software Testing
+**Student:** Aung Thet Khine  
 **Student ID:** 6705142032
 **University:** Siam University
+
+This lab covers `Mock`, `patch`, `patch.object`, call verification, `side_effect`.
+
+## Key Takeaway
+Patch a name where it is used, so tests never touch the real dependency.
 
 ## Overview
 - [`why-mock/`](why-mock/): Controlling an unpredictable dependency

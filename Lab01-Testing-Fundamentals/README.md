@@ -1,8 +1,14 @@
 # Lab 1: Testing Fundamentals
 
 **Course:** 192-211 Automated Software Testing
+**Student:** Aung Thet Khine  
 **Student ID:** 6705142032
 **University:** Siam University
+
+This lab covers pytest discovery, plain `assert`, reading output, `pytest.raises`.
+
+## Key Takeaway
+A test arranges data, acts once, then checks the result.
 
 ## Overview
 - [`first-test/`](first-test/): Writing and discovering simple tests

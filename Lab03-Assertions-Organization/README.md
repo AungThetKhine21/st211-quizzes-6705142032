@@ -1,8 +1,14 @@
 # Lab 3: Assertions and Organization
 
 **Course:** 192-211 Automated Software Testing
+**Student:** Aung Thet Khine  
 **Student ID:** 6705142032
 **University:** Siam University
+
+This lab covers collection and float assertions, test classes, markers, skip/xfail, `pytest.ini`.
+
+## Key Takeaway
+Markers and shared config let one suite be run in different ways.
 
 ## Overview
 - [`assertion-types/`](assertion-types/): Collections and floats

@@ -1,8 +1,14 @@
 # Lab 4: Fixtures and Test Data
 
 **Course:** 192-211 Automated Software Testing
+**Student:** Aung Thet Khine  
 **Student ID:** 6705142032
 **University:** Siam University
+
+This lab covers fixtures, `yield` teardown, scope, `conftest.py`, factory fixtures.
+
+## Key Takeaway
+Fixtures keep setup in one place while each test still gets clean data.
 
 ## Overview
 - [`first-fixture/`](first-fixture/): Reusable setup
